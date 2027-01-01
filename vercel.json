@@ -9,9 +9,24 @@
         { "key": "Content-Type", "value": "application/wasm" },
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" }
+      ]
     }
   ],
   "rewrites": [
-    { "source": "/((?!wasm/|assets/).*)", "destination": "/index.html" }
+    {
+      "source": "/((?!wasm/|assets/|robots\\.txt|sitemap\\.xml|site\\.webmanifest|google[a-z0-9]+\\.html).*)",
+      "destination": "/index.html"
+    }
   ]
 }

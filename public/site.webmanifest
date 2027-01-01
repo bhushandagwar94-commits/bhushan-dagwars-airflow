@@ -1,0 +1,9 @@
+{
+  "name": "Bhushan Dagwar's AirFlow",
+  "short_name": "AirFlow",
+  "description": "Real-time finger drawing shape & alphabet recognizer, 2-hand finger counter (0–10), and facial emotion & mood analyzer powered locally in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb"
+}
