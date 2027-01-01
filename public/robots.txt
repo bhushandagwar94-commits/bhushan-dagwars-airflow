@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bhushan-dagwars-airflow.vercel.app/sitemap.xml
+Sitemap: https://bhushan-dagwar-airflow.vercel.app/sitemap.xml
