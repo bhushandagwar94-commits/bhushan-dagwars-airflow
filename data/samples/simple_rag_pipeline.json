@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {"id": "rag_1", "label": "User Query", "shape": "circle", "x": 48, "y": 144, "width": 96, "height": 96},
+    {"id": "rag_2", "label": "Embed Query", "shape": "rect", "x": 216, "y": 168, "width": 156, "height": 58},
+    {"id": "rag_3", "label": "Vector DB Search", "shape": "rect", "x": 456, "y": 168, "width": 156, "height": 58},
+    {"id": "rag_4", "label": "Relevant?", "shape": "diamond", "x": 696, "y": 144, "width": 152, "height": 92},
+    {"id": "rag_5", "label": "Prompt + Context", "shape": "rect", "x": 936, "y": 168, "width": 156, "height": 58},
+    {"id": "rag_6", "label": "Answer", "shape": "circle", "x": 1176, "y": 144, "width": 96, "height": 96}
+  ],
+  "edges": [
+    {"id": "rag_e1", "source": "rag_1", "target": "rag_2"},
+    {"id": "rag_e2", "source": "rag_2", "target": "rag_3"},
+    {"id": "rag_e3", "source": "rag_3", "target": "rag_4", "label": "Top K"},
+    {"id": "rag_e4", "source": "rag_4", "target": "rag_5", "label": "Yes"},
+    {"id": "rag_e5", "source": "rag_5", "target": "rag_6"}
+  ]
+}

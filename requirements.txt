@@ -1,0 +1,9 @@
+# AirFlow Diagrammer — Python Rebuild
+streamlit>=1.40.0
+opencv-python>=4.10.0
+mediapipe>=0.10.14
+numpy>=1.26.0
+pydantic>=2.9.0
+networkx>=3.3
+pillow>=10.4.0
+pytest>=8.3.0

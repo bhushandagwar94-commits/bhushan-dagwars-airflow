@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {"id": "ec_1", "label": "Cart Ready", "shape": "circle", "x": 48, "y": 168, "width": 96, "height": 96},
+    {"id": "ec_2", "label": "Checkout Form", "shape": "rect", "x": 216, "y": 192, "width": 156, "height": 58},
+    {"id": "ec_3", "label": "Payment OK?", "shape": "diamond", "x": 456, "y": 168, "width": 152, "height": 92},
+    {"id": "ec_4", "label": "Retry Payment", "shape": "rect", "x": 456, "y": 336, "width": 156, "height": 58},
+    {"id": "ec_5", "label": "Reserve Stock", "shape": "rect", "x": 696, "y": 120, "width": 156, "height": 58},
+    {"id": "ec_6", "label": "Send Receipt", "shape": "rect", "x": 696, "y": 240, "width": 156, "height": 58},
+    {"id": "ec_7", "label": "Shipped", "shape": "circle", "x": 936, "y": 96, "width": 96, "height": 96}
+  ],
+  "edges": [
+    {"id": "ec_e1", "source": "ec_1", "target": "ec_2"},
+    {"id": "ec_e2", "source": "ec_2", "target": "ec_3"},
+    {"id": "ec_e3", "source": "ec_3", "target": "ec_4", "label": "Failed"},
+    {"id": "ec_e4", "source": "ec_3", "target": "ec_5", "label": "Paid"},
+    {"id": "ec_e5", "source": "ec_3", "target": "ec_6", "label": "Notify"},
+    {"id": "ec_e6", "source": "ec_5", "target": "ec_7"}
+  ]
+}

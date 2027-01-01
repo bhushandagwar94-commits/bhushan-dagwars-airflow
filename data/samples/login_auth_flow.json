@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {"id": "auth_1", "label": "Start", "shape": "circle", "x": 72, "y": 144, "width": 96, "height": 96},
+    {"id": "auth_2", "label": "Enter Credentials", "shape": "rect", "x": 240, "y": 168, "width": 156, "height": 58},
+    {"id": "auth_3", "label": "Valid?", "shape": "diamond", "x": 480, "y": 144, "width": 152, "height": 92},
+    {"id": "auth_4", "label": "Issue JWT Session", "shape": "rect", "x": 720, "y": 72, "width": 156, "height": 58},
+    {"id": "auth_5", "label": "Show Error", "shape": "rect", "x": 720, "y": 240, "width": 156, "height": 58},
+    {"id": "auth_6", "label": "Dashboard", "shape": "circle", "x": 960, "y": 48, "width": 96, "height": 96}
+  ],
+  "edges": [
+    {"id": "auth_e1", "source": "auth_1", "target": "auth_2"},
+    {"id": "auth_e2", "source": "auth_2", "target": "auth_3"},
+    {"id": "auth_e3", "source": "auth_3", "target": "auth_4", "label": "Yes"},
+    {"id": "auth_e4", "source": "auth_3", "target": "auth_5", "label": "No"},
+    {"id": "auth_e5", "source": "auth_4", "target": "auth_6"}
+  ]
+}

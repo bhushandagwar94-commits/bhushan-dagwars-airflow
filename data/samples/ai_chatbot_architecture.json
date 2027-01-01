@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    {"id": "cb_1", "label": "Message In", "shape": "circle", "x": 48, "y": 168, "width": 96, "height": 96},
+    {"id": "cb_2", "label": "Intent Router", "shape": "diamond", "x": 216, "y": 168, "width": 152, "height": 92},
+    {"id": "cb_3", "label": "Call Tool / API", "shape": "rect", "x": 456, "y": 72, "width": 156, "height": 58},
+    {"id": "cb_4", "label": "Search Knowledge", "shape": "rect", "x": 456, "y": 192, "width": 156, "height": 58},
+    {"id": "cb_5", "label": "Direct Reply", "shape": "rect", "x": 456, "y": 312, "width": 156, "height": 58},
+    {"id": "cb_6", "label": "Format Response", "shape": "rect", "x": 696, "y": 192, "width": 156, "height": 58},
+    {"id": "cb_7", "label": "Stream Out", "shape": "circle", "x": 936, "y": 168, "width": 96, "height": 96}
+  ],
+  "edges": [
+    {"id": "cb_e1", "source": "cb_1", "target": "cb_2"},
+    {"id": "cb_e2", "source": "cb_2", "target": "cb_3", "label": "Action"},
+    {"id": "cb_e3", "source": "cb_2", "target": "cb_4", "label": "Question"},
+    {"id": "cb_e4", "source": "cb_2", "target": "cb_5", "label": "Chat"},
+    {"id": "cb_e5", "source": "cb_3", "target": "cb_6"},
+    {"id": "cb_e6", "source": "cb_4", "target": "cb_6"},
+    {"id": "cb_e7", "source": "cb_5", "target": "cb_6"},
+    {"id": "cb_e8", "source": "cb_6", "target": "cb_7"}
+  ]
+}
